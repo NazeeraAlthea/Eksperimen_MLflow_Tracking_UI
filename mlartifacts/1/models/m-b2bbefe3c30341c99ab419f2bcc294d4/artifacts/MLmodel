@@ -1,0 +1,50 @@
+artifact_path: mlflow-artifacts:/1/models/m-b2bbefe3c30341c99ab419f2bcc294d4/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+is_signature_from_type_hint: false
+mlflow_version: 3.8.0
+model_id: m-b2bbefe3c30341c99ab419f2bcc294d4
+model_size_bytes: 2088
+model_uuid: m-b2bbefe3c30341c99ab419f2bcc294d4
+prompts: null
+run_id: a833bfa025a34ed1b6a0ce81b2caad1b
+signature:
+  inputs: '[{"type": "long", "name": "Hours_Studied", "required": true}, {"type":
+    "long", "name": "Attendance", "required": true}, {"type": "long", "name": "Sleep_Hours",
+    "required": true}, {"type": "long", "name": "Previous_Scores", "required": true},
+    {"type": "long", "name": "Tutoring_Sessions", "required": true}, {"type": "long",
+    "name": "Physical_Activity", "required": true}, {"type": "boolean", "name": "Parental_Involvement_Low",
+    "required": true}, {"type": "boolean", "name": "Parental_Involvement_Medium",
+    "required": true}, {"type": "boolean", "name": "Access_to_Resources_Low", "required":
+    true}, {"type": "boolean", "name": "Access_to_Resources_Medium", "required": true},
+    {"type": "boolean", "name": "Extracurricular_Activities_Yes", "required": true},
+    {"type": "boolean", "name": "Motivation_Level_Low", "required": true}, {"type":
+    "boolean", "name": "Motivation_Level_Medium", "required": true}, {"type": "boolean",
+    "name": "Internet_Access_Yes", "required": true}, {"type": "boolean", "name":
+    "Family_Income_Low", "required": true}, {"type": "boolean", "name": "Family_Income_Medium",
+    "required": true}, {"type": "boolean", "name": "Teacher_Quality_Low", "required":
+    true}, {"type": "boolean", "name": "Teacher_Quality_Medium", "required": true},
+    {"type": "boolean", "name": "School_Type_Public", "required": true}, {"type":
+    "boolean", "name": "Peer_Influence_Neutral", "required": true}, {"type": "boolean",
+    "name": "Peer_Influence_Positive", "required": true}, {"type": "boolean", "name":
+    "Learning_Disabilities_Yes", "required": true}, {"type": "boolean", "name": "Parental_Education_Level_High
+    School", "required": true}, {"type": "boolean", "name": "Parental_Education_Level_Postgraduate",
+    "required": true}, {"type": "boolean", "name": "Distance_from_Home_Moderate",
+    "required": true}, {"type": "boolean", "name": "Distance_from_Home_Near", "required":
+    true}, {"type": "boolean", "name": "Gender_Male", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "object", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-12-23 07:37:41.787940'
