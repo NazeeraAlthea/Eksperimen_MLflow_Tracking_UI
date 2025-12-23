@@ -9,7 +9,7 @@ import mlflow.sklearn
 
 # Load dataset hasil preprocessing
 df = pd.read_csv(
-    "preprocessing/student-performance_preprocessing/data.csv"
+    "student-performance_preprocessing/data.csv"
 )
 
 X = df.drop(columns=["Performance_Level"])
